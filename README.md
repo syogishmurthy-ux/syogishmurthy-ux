@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00B4D8&center=true&vCenter=true&width=640&lines=Data+Engineer+%40+Tredence+Analytics;PySpark+%C2%B7+Databricks+%C2%B7+Delta+Lake;Reconciling+10M%2B+records+field+by+field;Now+building+on+GCP%3A+BigQuery+%C2%B7+Dataflow;Open+to+product-company+roles" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F4A62A&center=true&vCenter=true&width=640&lines=Data+Engineer+%40+Tredence+Analytics;PySpark+%C2%B7+Databricks+%C2%B7+Delta+Lake;Reconciling+10M%2B+records+field+by+field;Now+building+on+GCP%3A+BigQuery+%C2%B7+Dataflow;Open+to+product-company+roles" alt="Typing intro"/>
 
-<a href="https://yogishmurthy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0077B6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://yogishmurthy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-F4A62A?style=for-the-badge&logo=vercel&logoColor=1B1206"/></a>
 <a href="https://linkedin.com/in/yogishmurthy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/syogishmurthy-ux?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0A1931?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/syogishmurthy-ux?tab=repositories"><img src="https://img.shields.io/badge/Repositories-211D19?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
@@ -36,13 +36,13 @@ looking_for: Data Engineering roles at product companies
 
 <img src="https://skillicons.dev/icons?i=python,postgres,azure,gcp,git,github,vscode&theme=dark" />
 
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge&logo=delta&logoColor=white"/>
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
-<img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-211D19?style=for-the-badge&logo=apachespark&logoColor=F4A62A"/>
+<img src="https://img.shields.io/badge/Databricks-211D19?style=for-the-badge&logo=databricks&logoColor=F4A62A"/>
+<img src="https://img.shields.io/badge/Delta%20Lake-211D19?style=for-the-badge&logo=delta&logoColor=F4A62A"/>
+<img src="https://img.shields.io/badge/Airflow-211D19?style=for-the-badge&logo=apacheairflow&logoColor=F4A62A"/>
+<img src="https://img.shields.io/badge/Snowflake-211D19?style=for-the-badge&logo=snowflake&logoColor=F4A62A"/>
+<img src="https://img.shields.io/badge/BigQuery-211D19?style=for-the-badge&logo=googlebigquery&logoColor=F4A62A"/>
+<img src="https://img.shields.io/badge/Pandas-211D19?style=for-the-badge&logo=pandas&logoColor=F4A62A"/>
 
 </div>
 
@@ -50,9 +50,9 @@ looking_for: Data Engineering roles at product companies
 
 | Project | Type | Stack | Status |
 |---|---|---|---|
-| **Data reconciliation framework** | Reusable, config-driven framework | PySpark · Delta Lake · Databricks · pytest | ![](https://img.shields.io/badge/-In%20progress-F59E0B?style=flat-square) |
-| **Batch lakehouse pipeline** | Medallion · CDC · SCD Type 2 | Databricks · Spark SQL · Workflows | ![](https://img.shields.io/badge/-Planned-6B7280?style=flat-square) |
-| **Real-time ad-tech analytics** | Streaming platform | Pub/Sub · Dataflow · BigQuery · Terraform | ![](https://img.shields.io/badge/-Planned-6B7280?style=flat-square) |
+| **Data reconciliation framework** | Reusable, config-driven framework | PySpark · Delta Lake · Databricks · pytest | ![](https://img.shields.io/badge/-In%20progress-F4A62A?style=flat-square) |
+| **Batch lakehouse pipeline** | Medallion · CDC · SCD Type 2 | Databricks · Spark SQL · Workflows | ![](https://img.shields.io/badge/-Planned-3A322A?style=flat-square) |
+| **Real-time ad-tech analytics** | Streaming platform | Pub/Sub · Dataflow · BigQuery · Terraform | ![](https://img.shields.io/badge/-Planned-3A322A?style=flat-square) |
 
 ## 🧭 Journey
 
@@ -67,9 +67,9 @@ looking_for: Data Engineering roles at product companies
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=syogishmurthy-ux&theme=tokyonight&hide_border=true&background=0a1931" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=syogishmurthy-ux&theme=dark&hide_border=true&background=12100E&ring=F4A62A&fire=F4A62A&currStreakLabel=F4A62A&sideLabels=CBBFAE&dates=8F8373" width="49%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=syogishmurthy-ux&theme=tokyo-night&hide_border=true&area=true&bg_color=0a1931&color=90e0ef&line=00b4d8&point=ffffff" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=syogishmurthy-ux&hide_border=true&area=true&bg_color=12100e&color=cbbfae&title_color=f4ece1&line=f4a62a&point=ffc864&area_color=f4a62a" width="100%"/>
 
 </div>
 
@@ -79,4 +79,4 @@ looking_for: Data Engineering roles at product companies
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0f4c81,100:0a1931&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f4a62a,50:3a2a18,100:12100e&height=120&section=footer" width="100%"/>
